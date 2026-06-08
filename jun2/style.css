@@ -1,0 +1,237 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+body{
+    font-family: 'Poppins', sans-serif;
+    background: #f5f5f5;
+}
+:root{
+    --primary-color: rgba(185, 1, 96, 1);
+    --secondary-color: rgba(46, 49, 146, 1);
+    --third-color: rgba(212, 20, 90, 0.25);
+    --fourth-color:linear-gradient(94.31deg, #d4145a40 0.96%, #2e319240 99.51%);
+    --fifth-color: linear-gradient(95.2deg, #B90160 2.23%, #2E3192 99.51%);
+;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 100px;
+}
+nav ul{
+    display: flex;
+    gap: 20px;
+}
+nav a{
+    color: rgba(115, 115, 115, 1);
+}
+.first{
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 0px 100px;
+}
+.first div{
+    width: 60%;
+}
+.first h1{
+    font-size: 50px;
+    color: black;
+    margin-bottom: 50px;
+}
+.first button{
+    padding: 10px 40px;
+    background: var(--fifth-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.first img{
+    width: 533px;
+}
+.second{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 0px 100px;
+    margin-top: 100px;
+}
+.second .title{
+    display: flex;
+    width: 100%;
+    gap: 15px;
+    justify-content: center;
+    align-items: end;
+}
+.second .title h2{
+    font-size: 50px;
+    color: var(--secondary-color);
+}
+.second .title h1{
+    font-size: 45px;
+    font-weight: 200;
+}
+.second ul{
+    display: flex;
+    gap: 50px;
+    margin-top: 100px;
+}
+.second ul li{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+    box-shadow: 5px 5px 10px var(--third-color);
+    border-radius: 10px;
+}
+.second ul li img{
+    width: 100%;
+    border-radius: 10px 10px 0px 0px;
+}
+.second ul li div{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: start;
+    gap: 10px;
+    padding: 0px 20px 20px 20px;
+}
+.second ul li p{
+    font-size: 15px;
+    color: grey;
+}
+.third{
+    padding: 0px 100px;
+    margin-top: 200px;
+    background: var(--fourth-color);
+}
+.third ul{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    padding: 130px 0px 70px 0px;
+}
+.third li{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    gap: 10px;
+    background-color: white;
+    border-radius: 10px;
+    padding: 25px 25px 40px 25px;
+    height: 200px;
+    text-align: center;
+    color: grey;
+    box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.25);
+}
+footer{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 100px;
+    padding: 200px;
+}
+footer div{
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+    gap: 20px;
+    width: 250px;
+}
+footer div h3{
+    font-weight: 700;
+}
+
+@media screen and (max-width: 768px){
+    nav ul{
+        display: none;
+    }
+    .first h1{
+        font-size: 35px;
+    }
+    .first button{
+        padding: 10px 20px;
+    }
+    .first img{
+        width: 280px;
+    }
+    .second .title h2{
+        font-size: 40px;
+        color: var(--primary-color);
+    }
+    .second .title h1{
+        font-size: 35px;
+    }
+    .second ul{
+        display: flex;
+        flex-direction: column;
+        gap: 50px;
+        margin-top: 50px;
+    }
+    .second ul li{
+        width: 594px;
+    }
+    .third ul{
+        display: flex;
+        flex-direction: column;
+        gap: 100px;
+        padding: 100px 0px;
+    }
+    footer{
+        gap: 20px;
+        padding: 100px;
+    }
+    footer h3{
+        font-size: 15px;
+    }
+}
+@media screen and (max-width: 568px){
+    .first img{
+        display: none;
+    }
+    .first{
+        background: url(./bgimg.png) no-repeat;
+        background-size: cover;
+        height: 400px;
+        text-align: center;
+        padding: 0px 20px;
+    }
+    .second .title{
+        width: 500px;
+    }
+    .second .title h1{
+        font-size: 20px;
+    }
+    .second .title h2{
+        font-size: 30px;
+    }
+    .second ul li{
+        width: 400px;
+    }
+    .third ul{
+        padding: 100px 0px;
+    }   
+    .third li{
+        width: 400px;
+    }
+    footer{
+        flex-direction: column;
+        gap: 50px;
+        padding: 100px 50px;
+        text-align: center;
+    }
+    footer div{
+        align-items: center;
+    }
+}
